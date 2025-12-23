@@ -1,0 +1,9 @@
+com\example\book\BookRepository.class
+com\example\book\BookController.class
+com\example\book\exception\ApiErrors.class
+com\example\book\PricingClient.class
+com\example\book\Book.class
+com\example\book\PricingClient$PriceResponse.class
+com\example\book\BookApplication.class
+com\example\book\BookService.class
+com\example\book\InstanceController.class

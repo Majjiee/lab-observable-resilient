@@ -1,0 +1,20 @@
+spring:
+  config:
+    activate:
+      on-profile: docker
+  datasource:
+    url: jdbc:mysql://mysql-db:3306/bookdb?allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: rootpassword
+    driverClassName: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+pricing:
+  service:
+    url: http://pricing-service:8082
